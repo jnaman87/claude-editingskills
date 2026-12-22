@@ -73,7 +73,7 @@ licenses/                  license texts and notices for everything bundled
 ### Claude Code (Mac or Linux)
 
 ```bash
-git clone <this-repo-url> video-image-skills
+git clone https://github.com/jnaman87/claude-editingskills.git video-image-skills
 mkdir -p ~/.claude/skills
 cp -R video-image-skills/skills/* ~/.claude/skills/
 cp -R video-image-skills/plugins/video-shotcraft ~/.claude/skills/video-shotcraft
